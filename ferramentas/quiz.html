@@ -3,31 +3,51 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quiz de Ciências - Theuskaa Unlimited</title>
+    <title>Quiz de Ciências • Theuskaa Unlimited</title>
     <link rel="stylesheet" href="../style.css" />
   </head>
   <body>
     <header>
+      <h1>Theuskaa Unlimited</h1>
+      <p>Quiz Interativo de Ciências • 6º Ano</p>
       <nav>
-        <ul>
-          <li><a href="../index.html">← Voltar ao Início</a></li>
-        </ul>
+        <a href="../index.html">← Voltar ao Hub</a>
       </nav>
-      <h1>Quiz de Ciências</h1>
-      <p>Teste os seus conhecimentos e acompanhe a sua pontuação!</p>
     </header>
 
     <main>
-      <section id="quiz-container">
+      <!-- Tela 1: Escolha do Conteúdo -->
+      <section id="selecao-tema">
+        <h2>Escolha o conteúdo que quer treinar:</h2>
+        <p class="subtitulo-selecao">
+          Organizado na sequência do 6º ano para facilitar seus estudos.
+        </p>
+        <div id="lista-temas"></div>
+      </section>
+
+      <!-- Tela 2: Quiz em andamento -->
+      <section id="quiz-container" hidden>
+        <div class="topo-quiz">
+          <span id="titulo-tema"></span>
+          <span id="progresso-quiz"></span>
+        </div>
+
         <h2 id="pergunta">Carregando pergunta...</h2>
         <div id="opcoes"></div>
         <p id="feedback"></p>
-        <button id="btn-proxima" hidden>Próxima pergunta</button>
+
+        <div id="acoes-quiz">
+          <button id="btn-proxima" hidden>Próxima pergunta</button>
+          <button id="btn-voltar-temas">Escolher outro conteúdo</button>
+        </div>
+
+        <!-- Informação discreta da BNCC no rodapé do quiz -->
+        <p id="info-bncc"></p>
       </section>
     </main>
 
     <footer>
-      <p>Desenvolvido por Matheus Evangelista</p>
+      <p>Theuskaa Unlimited • Ciências para o Ensino Fundamental</p>
     </footer>
 
     <script src="quiz.js"></script>
