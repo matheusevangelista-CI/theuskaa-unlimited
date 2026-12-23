@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cor-fundo: #0f172a;
+  --cor-card: #1e293b;
+  --cor-texto: #f8fafc;
+  --cor-primaria: #38bdf8;
+  --cor-secundaria: #a78bfa; /* ou #4ade80 se preferir verde */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+}
+
+header {
+  padding: 20px 40px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--cor-texto);
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--cor-primaria);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: var(--cor-primaria);
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+#ferramentas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+#ferramentas h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+article {
+  background-color: var(--cor-card);
+  padding: 25px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+article a {
+  display: inline-block;
+  background-color: var(--cor-primaria);
+  color: var(--cor-fundo);
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-align: center;
+  margin-top: auto;
+}
+
+article a:hover {
+  opacity: 0.85;
+}
+
+article span {
+  display: inline-block;
+  background-color: rgba(167, 139, 250, 0.15);
+  color: var(--cor-secundaria);
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-align: center;
+  margin-top: auto;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+@media (max-width: 768px) {
+  #ferramentas {
+    grid-template-columns: 1fr;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Estilos da página do Quiz */
+#quiz-container {
+  background-color: var(--cor-card);
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+#opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#opcoes button {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  border: 2px solid var(--cor-primaria);
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#opcoes button:hover:not(:disabled) {
+  background-color: var(--cor-primaria);
+  color: var(--cor-fundo);
+}
+
+#btn-proxima {
+  background-color: var(--cor-primaria);
+  color: var(--cor-fundo);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#btn-proxima:hover {
+  opacity: 0.85;
+}
