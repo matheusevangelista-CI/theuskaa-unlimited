@@ -140,8 +140,321 @@ const quizzesPorTema = {
                 correta: 2
             }
         ]
+    },
+    sistemaNervoso: {
+        ano: "6º Ano",
+        unidade: "Vida e Evolução",
+        bncc: "EF06CI07 • EF06CI10",
+        titulo: "6. Sistema Nervoso e Substâncias Psicoativas",
+        perguntas: [
+            {
+                pergunta: "Qual é a principal função do sistema nervoso no corpo humano?",
+                opcoes: [
+                    "Bombear sangue para todo o organismo.",
+                    "Coordenar ações voluntárias e involuntárias, além de captar estímulos.",
+                    "Realizar a digestão química dos alimentos.",
+                    "Produzir glóbulos vermelhos."
+                ],
+                correta: 1,
+                explicacao: "O sistema nervoso capta informações do ambiente e do próprio corpo, processa esses sinais e coordena nossas respostas e movimentos."
+            },
+            {
+                pergunta: "Quais são os dois principais órgãos que formam o Sistema Nervoso Central (SNC)?",
+                opcoes: [
+                    "Coração e pulmões.",
+                    "Encéfalo e medula espinal.",
+                    "Nervos e gânglios.",
+                    "Estômago e intestino."
+                ],
+                correta: 1,
+                explicacao: "O Sistema Nervoso Central é composto pelo encéfalo (que inclui o cérebro, o cerebelo e o tronco encefálico) e pela medula espinal, protegidos pelo crânio e pela coluna vertebral."
+            },
+            {
+                pergunta: "Ao encostar a mão sem querer em uma panela quente e puxá-la imediatamente, esse movimento rápido é chamado de:",
+                opcoes: [
+                    "Ato reflexo.",
+                    "Movimento voluntário planejado.",
+                    "Digestão mecânica.",
+                    "Respiração celular."
+                ],
+                correta: 0,
+                explicacao: "No ato reflexo, a medula espinal envia uma resposta rápida diretamente aos músculos, antes mesmo da informação chegar totalmente ao cérebro, ajudando a evitar lesões."
+            },
+            {
+                pergunta: "Por que substâncias psicoativas (como álcool e outras drogas) alteram o comportamento e os reflexos?",
+                opcoes: [
+                    "Porque atuam diretamente no sistema nervoso, alterando a comunicação entre os neurônios.",
+                    "Porque aumentam a absorção de água no intestino.",
+                    "Porque fortalecem os músculos esqueléticos.",
+                    "Porque aceleram apenas o crescimento dos ossos."
+                ],
+                correta: 0,
+                explicacao: "As substâncias psicoativas interferem no funcionamento do sistema nervoso central, podendo reduzir reflexos, atenção e capacidade de julgamento."
+            }
+        ]
+    },
+    visaoELentes: {
+        ano: "6º Ano",
+        unidade: "Vida e Evolução",
+        bncc: "EF06CI08",
+        titulo: "7. Visão e Lentes Corretivas",
+        perguntas: [
+            {
+                pergunta: "Qual estrutura do olho funciona como uma lente natural que ajuda a focar a luz na retina?",
+                opcoes: [
+                    "Íris",
+                    "Pupila",
+                    "Cristalino",
+                    "Nervo óptico"
+                ],
+                correta: 2,
+                explicacao: "O cristalino ajusta seu formato para focar a luz corretamente sobre a retina, permitindo que enxerguemos objetos de perto e de longe."
+            },
+            {
+                pergunta: "Uma pessoa que tem dificuldade para enxergar objetos distantes (miopia) geralmente usa qual tipo de lente corretiva?",
+                opcoes: [
+                    "Lente convergente (convexa)",
+                    "Lente divergente (côncava)",
+                    "Espelho plano",
+                    "Lente opaca"
+                ],
+                correta: 1,
+                explicacao: "Na miopia, a imagem se forma antes da retina. A lente divergente (côncava) espalha um pouco os raios de luz para que o foco caia exatamente na retina."
+            },
+            {
+                pergunta: "Qual é a função da pupila no olho humano?",
+                opcoes: [
+                    "Levar a imagem até o cérebro.",
+                    "Controlar a quantidade de luz que entra no olho, abrindo ou fechando conforme a claridade.",
+                    "Proteger a parte externa do olho como uma tampa.",
+                    "Produzir lágrimas para lubrificar o olho."
+                ],
+                correta: 1,
+                explicacao: "A pupila é a abertura no centro da íris. Em ambientes escuros ela se dilata para captar mais luz, e em locais muito claros ela se contrai."
+            },
+            {
+                pergunta: "Na hipermetropia, a pessoa tem mais dificuldade para enxergar de perto. Qual lente corrige esse problema?",
+                opcoes: [
+                    "Lente divergente (côncava).",
+                    "Lente convergente (convexa).",
+                    "Vidro escuro comum.",
+                    "Espelho côncavo."
+                ],
+                correta: 1,
+                explicacao: "Na hipermetropia, a imagem se formaria atrás da retina. A lente convergente (convexa) aproxima os raios de luz para que o foco aconteça exatamente na retina."
+            }
+        ]
+    },
+    sistemaLocomotor: {
+        ano: "6º Ano",
+        unidade: "Vida e Evolução",
+        bncc: "EF06CI09",
+        titulo: "8. Sistema Locomotor",
+        perguntas: [
+            {
+                pergunta: "A locomoção humana depende da ação integrada entre quais sistemas?",
+                opcoes: [
+                    "Digestório e respiratório.",
+                    "Muscular, esquelético e nervoso.",
+                    "Circulatório e urinário.",
+                    "Reprodutor e endócrino."
+                ],
+                correta: 1,
+                explicacao: "O sistema nervoso envia o comando, os músculos se contraem e relaxam, e os ossos (ligados pelas articulações) funcionam como alavancas para gerar o movimento."
+            },
+            {
+                pergunta: "Qual é a função dos tendões no sistema locomotor?",
+                opcoes: [
+                    "Unir um osso ao outro nas articulações.",
+                    "Produzir cálcio para fortalecer o esqueleto.",
+                    "Ligar os músculos aos ossos, transmitindo a força da contração.",
+                    "Proteger o cérebro dentro do crânio."
+                ],
+                correta: 2,
+                explicacao: "Os tendões prendem os músculos aos ossos; já os ligamentos são responsáveis por unir os ossos entre si nas articulações."
+            },
+            {
+                pergunta: "Como se chamam as regiões onde dois ou mais ossos se encontram, permitindo o movimento do corpo?",
+                opcoes: [
+                    "Tendões.",
+                    "Articulações.",
+                    "Neurônios.",
+                    "Fibras musculares."
+                ],
+                correta: 1,
+                explicacao: "As articulações (como joelho, cotovelo e ombro) conectam os ossos e, junto com as cartilagens e ligamentos, permitem movimentos suaves."
+            },
+            {
+                pergunta: "Além de permitir a locomoção, qual outra função importante o sistema esquelético desempenha?",
+                opcoes: [
+                    "Proteger órgãos vitais, como o cérebro, o coração e os pulmões.",
+                    "Realizar a digestão das proteínas.",
+                    "Filtrar o sangue para formar a urina.",
+                    "Trocar gás oxigênio por gás carbônico."
+                ],
+                correta: 0,
+                explicacao: "O crânio protege o encéfalo, a coluna vertebral protege a medula espinal e a caixa torácica (costelas e esterno) protege o coração e os pulmões."
+            }
+        ]
+    }, camadasDaTerra: {
+        ano: "6º Ano",
+        unidade: "Terra e Universo",
+        bncc: "EF06CI11",
+        titulo: "9. Camadas da Terra",
+        perguntas: [
+            {
+                pergunta: "Quais são as três principais camadas internas da Terra, de fora para dentro?",
+                opcoes: [
+                    "Manto, núcleo e crosta.",
+                    "Crosta, manto e núcleo.",
+                    "Núcleo, crosta e atmosfera.",
+                    "Litosfera, hidrosfera e biosfera."
+                ],
+                correta: 1,
+                explicacao: "A Terra é dividida em crosta (camada mais externa e sólida), manto (camada intermediária, onde há o magma) e núcleo (região central, muito quente e densa)."
+            },
+            {
+                pergunta: "Qual é a camada externa da Terra onde vivemos, formada por rochas sólidas?",
+                opcoes: [
+                    "Núcleo interno.",
+                    "Manto.",
+                    "Crosta terrestre.",
+                    "Atmosfera."
+                ],
+                correta: 2,
+                explicacao: "A crosta terrestre é a camada mais fina e superficial do planeta, formando os continentes e o fundo dos oceanos."
+            },
+            {
+                pergunta: "A camada gasosa que envolve a Terra, protegendo os seres vivos e fornecendo o ar que respiramos, é chamada de:",
+                opcoes: [
+                    "Hidrosfera.",
+                    "Atmosfera.",
+                    "Litosfera.",
+                    "Núcleo."
+                ],
+                correta: 1,
+                explicacao: "A atmosfera é a camada de gases ao redor do planeta, essencial para a respiração, o controle da temperatura e a proteção contra radiações solares nocivas."
+            },
+            {
+                pergunta: "O conjunto de todas as águas do planeta (oceanos, rios, lagos, geleiras e águas subterrâneas) forma a:",
+                opcoes: [
+                    "Litosfera.",
+                    "Atmosfera.",
+                    "Hidrosfera.",
+                    "Crosta."
+                ],
+                correta: 2,
+                explicacao: "A hidrosfera reúne toda a água da Terra nos estados líquido, sólido e gasoso."
+            }
+        ]
+    },
+    rochasEFosseis: {
+        ano: "6º Ano",
+        unidade: "Terra e Universo",
+        bncc: "EF06CI12",
+        titulo: "10. Rochas e Fósseis",
+        perguntas: [
+            {
+                pergunta: "Como são chamadas as rochas formadas pelo resfriamento e solidificação do magma ou lava vulcânica?",
+                opcoes: [
+                    "Rochas sedimentares.",
+                    "Rochas metamórficas.",
+                    "Rochas magmáticas (ou ígneas).",
+                    "Fósseis."
+                ],
+                correta: 2,
+                explicacao: "As rochas magmáticas (como o granito e o basalto) surgem quando o magma se resfria e endurece no interior ou na superfície da Terra."
+            },
+            {
+                pergunta: "Em qual tipo de rocha os fósseis são encontrados com muito mais frequência?",
+                opcoes: [
+                    "Rochas sedimentares.",
+                    "Rochas magmáticas.",
+                    "Metais puros.",
+                    "Lava vulcânica recente."
+                ],
+                correta: 0,
+                explicacao: "As rochas sedimentares se formam em camadas ao longo de milhões de anos, podendo soterrar e preservar restos ou vestígios de seres vivos antigos."
+            },
+            {
+                pergunta: "O que são fósseis?",
+                opcoes: [
+                    "Qualquer pedra brilhante encontrada em rios.",
+                    "Restos ou vestígios de seres vivos antigos preservados em rochas.",
+                    "Apenas ossos de dinossauros modernos.",
+                    "Rochas formadas dentro de vulcões."
+                ],
+                correta: 1,
+                explicacao: "Fósseis podem ser ossos, conchas, folhas, pegadas ou qualquer vestígio de organismos que viveram há milhares ou milhões de anos."
+            },
+            {
+                pergunta: "Qual é o nome da rocha que se forma quando outra rocha já existente sofre grande calor e pressão no interior da Terra?",
+                opcoes: [
+                    "Rocha sedimentar.",
+                    "Rocha metamórfica.",
+                    "Areia.",
+                    "Rocha magmática."
+                ],
+                correta: 1,
+                explicacao: "As rochas metamórficas (como o mármore e o gnaisse) passam por transformações em sua estrutura devido à alta temperatura e pressão, sem chegar a derreter completamente."
+            }
+        ]
+    },
+    formaEMovimentosDaTerra: {
+        ano: "6º Ano",
+        unidade: "Terra e Universo",
+        bncc: "EF06CI13 • EF06CI14",
+        titulo: "11. Forma e Movimentos da Terra",
+        perguntas: [
+            {
+                pergunta: "Qual é o nome do movimento que a Terra realiza ao girar em torno do seu próprio eixo, dando origem aos dias e às noites?",
+                opcoes: [
+                    "Translação.",
+                    "Rotação.",
+                    "Órbita.",
+                    "Precessão."
+                ],
+                correta: 1,
+                explicacao: "A rotação leva cerca de 24 horas para ser completada e faz com que diferentes regiões da Terra fiquem iluminadas pelo Sol alternadamente."
+            },
+            {
+                pergunta: "O movimento de translação da Terra ao redor do Sol dura aproximadamente quanto tempo?",
+                opcoes: [
+                    "24 horas.",
+                    "30 dias.",
+                    "365 dias e 6 horas (um ano).",
+                    "7 dias."
+                ],
+                correta: 2,
+                explicacao: "Essas 6 horas extras se somam e, a cada 4 anos, formam um dia a mais (29 de fevereiro) no ano bissexto."
+            },
+            {
+                pergunta: "Por que as estações do ano (primavera, verão, outono e inverno) acontecem?",
+                opcoes: [
+                    "Apenas porque a Terra fica mais perto do Sol no verão.",
+                    "Por causa da inclinação do eixo da Terra somada ao movimento de translação.",
+                    "Porque o Sol muda de tamanho ao longo do ano.",
+                    "Porque a Lua bloqueia a luz solar durante o inverno."
+                ],
+                correta: 1,
+                explicacao: "A inclinação do eixo terrestre faz com que cada hemisfério receba mais ou menos luz solar direta em diferentes épocas do ano durante a translação."
+            },
+            {
+                pergunta: "Por que vemos o Sol 'nascer' a leste e se 'pôr' a oeste todos os dias?",
+                opcoes: [
+                    "Porque o Sol gira rapidamente ao redor da Terra.",
+                    "Porque a Terra gira em torno de si mesma (rotação) no sentido de oeste para leste.",
+                    "Porque as nuvens empurram a luz do Sol.",
+                    "Porque a Lua puxa o Sol durante a noite."
+                ],
+                correta: 1,
+                explicacao: "Esse é um movimento aparente do Sol no céu, causado pela rotação da Terra de oeste para leste."
+            }
+        ]
     }
 };
+
+
 
 // 2. Variáveis de controle
 let temaAtual = null;
@@ -214,12 +527,14 @@ function verificarResposta(indexEscolhido, botaoClicado) {
     const todosBotoes = elOpcoes.querySelectorAll("button");
     todosBotoes.forEach(btn => btn.disabled = true);
 
+    const extra = atual.explicacao ? ` — ${atual.explicacao}` : "";
+
     if (indexEscolhido === atual.correta) {
         pontuacao++;
-        elFeedback.textContent = "✅ Correto!";
+        elFeedback.textContent = `✅ Correto!${extra}`;
         botaoClicado.style.borderColor = "#4ade80";
     } else {
-        elFeedback.textContent = `❌ Quase! A resposta certa era: ${atual.opcoes[atual.correta]}`;
+        elFeedback.textContent = `❌ Quase! A resposta certa era: ${atual.opcoes[atual.correta]}${extra}`;
         botaoClicado.style.borderColor = "#f87171";
         todosBotoes[atual.correta].style.borderColor = "#4ade80";
     }
